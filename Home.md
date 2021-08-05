@@ -13,4 +13,4 @@ The main mechanism working behind this tool is to collect all jshorty files pres
 The target is to make it as flexible and easy as possible while being able enough to define just any kind of syntax possible.
 
 #### How to add a custom syntax?
-Follow this guide towards making a simple syntax https://github.com/Minecraftian14/JShortyOutlet/wiki/Getting-Started
+Follow this guide towards making a simple syntax [Getting Started](https://github.com/Minecraftian14/JShortyOutlet/wiki/Getting-Started)
