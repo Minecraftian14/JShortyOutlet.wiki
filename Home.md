@@ -1,4 +1,4 @@
-###  Hey there! How's you day 😁?
+###  Hey there! How's your day 😁?
 ### This is the JShorty wiki!
 ***
 
