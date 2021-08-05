@@ -2,8 +2,9 @@
 
 #### Target
 
-Let's start with a simple syntax to allow us to import classes using the C++ style.
+Let's start with a simple syntax to allow us to import classes using the C++ and C# style.
 `#include<java.util.List.h>` will be converted to `import java.util.List;`
+and `using java.util.ArrayList;` will be converted to `import java.util.ArrayList;`
 
 #### Creating a JShorty syntax file.
 
