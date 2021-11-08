@@ -273,8 +273,8 @@ Because I love Java, I will be creating a syntax similar to Java only. Let's go 
 
 ```
 createDissectorMethod("nameOfTheMethod")
-   .parameter("param1", """some docs about param1""")
-   .parameter("param2", """some docs about param2""")
+   .parameter("h_abv", """some docs about param1""")
+   .parameter("h_blw", """some docs about param2""")
    .description("""
        A doc about what the method returns.
    """)
@@ -282,6 +282,58 @@ createDissectorMethod("nameOfTheMethod")
    .fade(0, h_in_2 - h_abv, 0, h_in_2 - h_abv - fadeLength)
    .fade(0, h_in_2 + h_blw, 0, h_in_2 + h_blw + fadeLength);
 ```
+
+As you can see, `h_abv` and `h_blw` are two such parameters we define and `h_abv_2` and `h_blw_2` are their halves respectively.
+
+Inside of `crop` it's just a complicated **boolean expression**, we shouldnt be bothered about what exactly it is.
+
+Similarly, inside of `fade` we have a pair of coords given as **4 parameters**. Once again, we can ignore what exactly it is.
+
+What maters here is:
+* Create more variables like `h_blw_2` **only if required**.
+* Feeding 1 boolean expression to `crop`.
+* Feeding 4 parameters to `fade`.
+
+Let's first handle the regex for our identity. Note, that it shouldnt bother about the different method calls, we just need to grab this whole block.
+
+```regex
+\\n([ ]*createDissectorMethod\\(\"(\\w+)\"\\)([^;]+);)
+```
+
+Note, that \\n is outside of the first regex group, therefore it wont be replaced: that is, everything inside of the first group will be replaced.
+
+This regex starts simply by matching the method call, ie, createDissectorMethod and matches until a `;` is reached.
+
+Here,
+* Group 1 represents the whole method call.
+* Parenthesis starts.
+* Group 2 represents some word inside a pair of double quotes.
+* Group 3 anything after group 2 until/except ;.
+
+Thus the identity part ends here.
+
+Next we should move on to elements.
+
+### Elements
+
+TODO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
